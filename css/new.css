@@ -1,0 +1,148 @@
+#container
+{
+  height: auto;
+  width: 1200px;
+  background-color: white;
+  margin-top: 0px;
+  margin-right: auto;
+  margin-left:auto;
+  margin-bottom:0px;
+  padding-top: 10px;
+} 
+header
+{
+   height: 200px;
+   width: 1150px;
+   background-color: lightblue;
+   margin-top: 10px;
+   margin-right: 25px;
+   margin-left:25px;
+   margin-bottom:10px;
+   border: 1px solid white;
+   border-radius: 20px;
+   font-size: 30px;
+   font-family: Arial, Helvetica, sans-serif;
+   font-weight: medium;
+   color: white;
+   display: inline-block;
+   text-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3);
+  }
+.navbar
+{
+  height: 60px;
+  width: 1150px;
+  margin-right: 25px;
+  margin-left:25px;
+  background-color: lightblue;
+  border:1px solid lightblue;
+  box-sizing:border-box ;
+  border-radius: 50px;
+  box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.3);
+  overflow: visible;
+  position: relative;
+  z-index: 999;
+}
+.navbar a
+{
+  display: inline;
+  float: left;
+  color: white;
+  overflow: hidden;
+  text-decoration: none;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 20px;
+  padding: 14px 16px; 
+  transition: opacity 0.15s; 
+}
+.dropdown
+{
+  float: left;
+  overflow: visible;
+  transition: opacity 0.15s;
+  position: relative;
+}
+.dropdown .dropbtn
+{
+  font-size: 20px;
+  border: none;
+  outline: none;
+  color: white;
+  padding: 14px 16px;
+  background-color: lightblue;
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+}
+.navbar a:hover, .dropdown:hover .dropbtn
+{
+  opacity: 0.8;
+}
+
+.navbar a:active, .dropdown:active .dropbtn
+{
+  opacity: 0.5;
+}
+.dropdown-content
+{
+  display: none;
+  position: absolute;
+  background-color: white;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.3);
+  z-index: 1000;
+}
+.dropdown-content a
+{
+ float: none;
+ color:black;
+ padding: 12px 16px;
+ text-decoration: none;
+ display: block;
+ text-align: left;
+ transition: background-color 0.15s;
+}
+.dropdown-content a:hover
+{
+  background-color: rgba(173,216,230,0.3);
+}
+.dropdown-content a:active
+{
+   background-color: rgba(173,216,230,0.8);
+}
+.dropdown:hover .dropdown-content
+{
+  display: block;
+}
+.main
+{
+  height: auto;
+  min-height: 600px;
+  width: 1150px;
+  background-color: lightblue;
+  margin-top: 20px;
+  margin-right: 25px;
+  margin-left:25px;
+  margin-bottom:10px;
+  border: 1px solid white;
+  border-radius: 20px;
+  font-size: 30px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: medium;
+  color: white;
+  display: inline-block;
+  text-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3);
+  overflow: visible;
+  z-index: 1;
+}
+.myRow
+{
+  height: auto;
+  min-height: 500px;
+  width: 100%;
+}
+.myRow H2
+{
+  font-size: 18px;
+  color: black;
+  text-shadow: none;
+  margin: 10px 0;
+} 
